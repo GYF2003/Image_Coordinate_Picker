@@ -7,13 +7,13 @@
 @Function : Tkinter GUI界面
 """
 
+
 import os
 import sys
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 from PIL import Image, ImageTk
 from PIL.Image import Resampling
-
 from coordinate_picker import CoordinatePicker
 
 class CoordinatePickerApp:
